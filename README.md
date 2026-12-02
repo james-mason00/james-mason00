@@ -1,4 +1,4 @@
-<img src="images/michigan-ece.webp" width="150" align="right" alt="University of Michigan ECE" />
+<img src="images/ece-photo-placeholder.webp" width="150" align="right" alt="Michigan ECE" />
 
 # Hi, I'm James
 
