@@ -1,6 +1,7 @@
-<img src="images/ece-photo-placeholder.webp" width="175" align="right" alt="Michigan ECE" />
-
-<h1>Hi, I'm James</h1>
+<h1>
+  Hi, I'm James
+  <img src="images/ece-photo-placeholder.webp" width="120" alt="Michigan ECE" align="right" />
+</h1>
 
 Electrical Engineering student at the University of Michigan interested in embedded systems, electrical engineering, and software development.
 
