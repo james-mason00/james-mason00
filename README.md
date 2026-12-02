@@ -1,3 +1,5 @@
+<img src="images/michigan-ece.webp" width="150" align="right" alt="University of Michigan ECE" />
+
 # Hi, I'm James
 
 Electrical Engineering student at the University of Michigan interested in embedded systems, electrical engineering, and software development.
